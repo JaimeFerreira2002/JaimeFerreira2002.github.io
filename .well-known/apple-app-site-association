@@ -3,12 +3,24 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["3CYC8T4W78.com.jaimeferreira.cardex"],
+        "appIDs": [
+          "3CYC8T4W78.com.jaimeferreira.cardex"
+        ],
         "components": [
-          { "/": "/cardex-site/u/*", "comment": "Spotter profile links" }
+          {
+            "/": "/cardex-site/u/*",
+            "comment": "Spotter profile links"
+          },
+          {
+            "/": "/cardex-site/c/*",
+            "comment": "Community invite links"
+          }
         ],
         "appID": "3CYC8T4W78.com.jaimeferreira.cardex",
-        "paths": ["/cardex-site/u/*"]
+        "paths": [
+          "/cardex-site/u/*",
+          "/cardex-site/c/*"
+        ]
       }
     ]
   }
